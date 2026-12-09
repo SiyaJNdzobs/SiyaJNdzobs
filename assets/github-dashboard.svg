@@ -108,7 +108,7 @@ stroke="#30363d"
 />
 
 <text x="70" y="145" class="number">
-467
+501
 </text>
 
 <text x="70" y="170" class="label">
@@ -127,7 +127,7 @@ stroke="#30363d"
 />
 
 <text x="250" y="145" class="number">
-375
+409
 </text>
 
 <text x="250" y="170" class="label">
@@ -211,7 +211,7 @@ Contribution Activity
       width="20"
       height="20"
       rx="4"
-      fill="#0e4429"
+      fill="#161b22"
     />
     
     <rect
@@ -310,7 +310,7 @@ Contribution Activity
       width="20"
       height="20"
       rx="4"
-      fill="#161b22"
+      fill="#0e4429"
     />
     
     <rect
@@ -319,7 +319,7 @@ Contribution Activity
       width="20"
       height="20"
       rx="4"
-      fill="#0e4429"
+      fill="#161b22"
     />
     
     <rect
@@ -328,7 +328,7 @@ Contribution Activity
       width="20"
       height="20"
       rx="4"
-      fill="#161b22"
+      fill="#26a641"
     />
     
     <rect
@@ -337,7 +337,7 @@ Contribution Activity
       width="20"
       height="20"
       rx="4"
-      fill="#26a641"
+      fill="#161b22"
     />
     
     <rect
@@ -364,7 +364,7 @@ Contribution Activity
       width="20"
       height="20"
       rx="4"
-      fill="#161b22"
+      fill="#006d32"
     />
     
     <rect
@@ -373,7 +373,7 @@ Contribution Activity
       width="20"
       height="20"
       rx="4"
-      fill="#006d32"
+      fill="#161b22"
     />
     
     <rect
@@ -454,7 +454,7 @@ Contribution Activity
       width="20"
       height="20"
       rx="4"
-      fill="#161b22"
+      fill="#006d32"
     />
     
     <rect
@@ -463,7 +463,7 @@ Contribution Activity
       width="20"
       height="20"
       rx="4"
-      fill="#006d32"
+      fill="#39d353"
     />
     
     <rect
@@ -506,7 +506,7 @@ Languages
     <rect
       x="700"
       y="192"
-      width="204"
+      width="208"
       height="12"
       rx="6"
       fill="#58a6ff"
@@ -517,7 +517,7 @@ Languages
       y="205"
       class="percentage"
     >
-      92.9%
+      94.9%
     </text>
     
     <text x="600" y="240" class="language">
@@ -536,7 +536,7 @@ Languages
     <rect
       x="700"
       y="227"
-      width="8"
+      width="6"
       height="12"
       rx="6"
       fill="#58a6ff"
@@ -547,7 +547,7 @@ Languages
       y="240"
       class="percentage"
     >
-      3.8%
+      3.0%
     </text>
     
     <text x="600" y="275" class="language">
@@ -566,7 +566,7 @@ Languages
     <rect
       x="700"
       y="262"
-      width="6"
+      width="3"
       height="12"
       rx="6"
       fill="#58a6ff"
@@ -577,7 +577,7 @@ Languages
       y="275"
       class="percentage"
     >
-      2.7%
+      1.7%
     </text>
     
     <text x="600" y="310" class="language">
@@ -607,7 +607,7 @@ Languages
       y="310"
       class="percentage"
     >
-      0.4%
+      0.3%
     </text>
     
     <text x="600" y="345" class="language">
@@ -641,7 +641,7 @@ Languages
     </text>
     
     <text x="600" y="380" class="language">
-      Shell
+      MATLAB
     </text>
 
     <rect
@@ -686,19 +686,43 @@ Recent Activity
 
 
     <text x="55" y="475" class="activity">
-       Pushed 0 commit(s) to SiyaJNdzobs/Sentinel_GridV2.0
+       Pushed 0 commit(s) to SiyaJNdzobs/Student-Voice
     </text>
 
     <text x="900" y="475" class="date">
-      09 Nov 2026
+      08 Dec 2026
     </text>
     
     <text x="55" y="513" class="activity">
-       Pushed 0 commit(s) to SiyaJNdzobs/Sentinel_GridV2.0
+       Pushed 0 commit(s) to SiyaJNdzobs/Loan-Prediction
     </text>
 
     <text x="900" y="513" class="date">
-      09 Nov 2026
+      08 Dec 2026
+    </text>
+    
+    <text x="55" y="551" class="activity">
+       Pushed 0 commit(s) to SiyaJNdzobs/Loan-Prediction
+    </text>
+
+    <text x="900" y="551" class="date">
+      08 Dec 2026
+    </text>
+    
+    <text x="55" y="589" class="activity">
+       Created branch in SiyaJNdzobs/Student-Voice
+    </text>
+
+    <text x="900" y="589" class="date">
+      07 Dec 2026
+    </text>
+    
+    <text x="55" y="627" class="activity">
+       Pushed 0 commit(s) to SiyaJNdzobs/Student-Voice
+    </text>
+
+    <text x="900" y="627" class="date">
+      07 Dec 2026
     </text>
     
 
